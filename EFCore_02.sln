@@ -1,0 +1,63 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Demo", "Demo\Demo.csproj", "{32DC4975-FB91-4197-B126-61ED662D548B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assignment", "Assignment\Assignment.csproj", "{AC46AC6C-0063-476D-A45C-A6ECAD7C06F9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ERD5", "ERD5", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sales", "Sales_Office\Sales.csproj", "{77FCDBE7-4402-4299-B2AE-65EBE29AE5CF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "musician", "musician\musician.csproj", "{052BAFE5-D6C6-4B2E-B1C0-D4551A9DCD22}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "hospital", "hospital\hospital.csproj", "{AAA7B595-DEF0-407E-A712-CE07994A5ECD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AirLine", "AirLine\AirLine.csproj", "{F7B01813-A484-4C3E-AEE9-9185F0F1974E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{32DC4975-FB91-4197-B126-61ED662D548B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32DC4975-FB91-4197-B126-61ED662D548B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32DC4975-FB91-4197-B126-61ED662D548B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32DC4975-FB91-4197-B126-61ED662D548B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AC46AC6C-0063-476D-A45C-A6ECAD7C06F9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC46AC6C-0063-476D-A45C-A6ECAD7C06F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC46AC6C-0063-476D-A45C-A6ECAD7C06F9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC46AC6C-0063-476D-A45C-A6ECAD7C06F9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{77FCDBE7-4402-4299-B2AE-65EBE29AE5CF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77FCDBE7-4402-4299-B2AE-65EBE29AE5CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77FCDBE7-4402-4299-B2AE-65EBE29AE5CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77FCDBE7-4402-4299-B2AE-65EBE29AE5CF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{052BAFE5-D6C6-4B2E-B1C0-D4551A9DCD22}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{052BAFE5-D6C6-4B2E-B1C0-D4551A9DCD22}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{052BAFE5-D6C6-4B2E-B1C0-D4551A9DCD22}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{052BAFE5-D6C6-4B2E-B1C0-D4551A9DCD22}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AAA7B595-DEF0-407E-A712-CE07994A5ECD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AAA7B595-DEF0-407E-A712-CE07994A5ECD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AAA7B595-DEF0-407E-A712-CE07994A5ECD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AAA7B595-DEF0-407E-A712-CE07994A5ECD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F7B01813-A484-4C3E-AEE9-9185F0F1974E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7B01813-A484-4C3E-AEE9-9185F0F1974E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7B01813-A484-4C3E-AEE9-9185F0F1974E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7B01813-A484-4C3E-AEE9-9185F0F1974E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{77FCDBE7-4402-4299-B2AE-65EBE29AE5CF} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{052BAFE5-D6C6-4B2E-B1C0-D4551A9DCD22} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{AAA7B595-DEF0-407E-A712-CE07994A5ECD} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{F7B01813-A484-4C3E-AEE9-9185F0F1974E} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0C26DBAF-3D7A-4E13-98F6-42C53F87CCEE}
+	EndGlobalSection
+EndGlobal
